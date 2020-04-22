@@ -14,5 +14,8 @@ As of now, the markdown parser that will be chosen is called `marked` (https://g
 - Syntax Highlighting
 - It turns out we can style the converted markdown with CSS (the generated markdown has a `<pre>` tag wrapped).
 
+# Wild Ideas
+- Design System: think about the UI component existed so far, they can be put into a really simple Design System (like Note List on the Sidebar, it has an empty and non-empty state).
+
 # References
 - Store Pattern -> https://gebyte.com/state-management-in-angular-with-observable-store-services/
